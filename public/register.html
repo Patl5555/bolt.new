@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GFMS Training - Register</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="light-theme">
+    <header class="header">
+        <div class="logo">GFMS Training</div>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="form-container">
+            <h2>Student Registration</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="full_name">Full Name</label>
+                    <input type="text" id="full_name" name="full_name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="plant_id">Plant ID</label>
+                    <input type="text" id="plant_id" name="plant_id" required>
+                </div>
+                <div class="form-group">
+                    <label for="rank">Rank</label>
+                    <input type="text" id="rank" name="rank">
+                </div>
+                <div class="form-group">
+                    <label for="reg_corps">Regiment/Corps</label>
+                    <input type="text" id="reg_corps" name="reg_corps">
+                </div>
+                <div class="form-group">
+                    <label for="camp_barracks">Camp/Barracks</label>
+                    <input type="text" id="camp_barracks" name="camp_barracks">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <div class="spinner" id="register-spinner"></div>
+            </form>
+        </div>
+    </main>
+
+    <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>
