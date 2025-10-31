@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GFMS Admin - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="light-theme">
+    <div class="admin-dashboard">
+        <aside class="admin-sidebar">
+            <h2>GFMS Admin</h2>
+            <nav>
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#students" class="nav-link">Students</a>
+                <a href="#tests" class="nav-link">Tests</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#sites" class="nav-link">Sites</a>
+                <a href="#settings" class="nav-link">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="admin-main-content">
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="admin-section active">
+                <h1>Dashboard</h1>
+                <div class="stat-cards" id="stat-cards-container"></div>
+            </section>
+
+            <!-- Students Section -->
+            <section id="students" class="admin-section">
+                <h2>Manage Students</h2>
+                <button class="btn" id="export-students-btn">Export Students (CSV)</button>
+                <table class="data-table" id="students-table"></table>
+            </section>
+
+            <!-- Tests Section -->
+            <section id="tests" class="admin-section">
+                <h2>Manage Tests</h2>
+                <button class="btn" id="create-test-btn">Create New Test</button>
+                <table class="data-table" id="tests-table"></table>
+            </section>
+
+            <!-- Courses Section -->
+            <section id="courses" class="admin-section">
+                <h2>Manage Courses</h2>
+                <button class="btn" id="create-course-btn">Create New Course</button>
+                <table class="data-table" id="courses-table"></table>
+            </section>
+
+            <!-- Sites Section -->
+            <section id="sites" class="admin-section">
+                <h2>Manage Training Sites</h2>
+                <button class="btn" id="create-site-btn">Create New Site</button>
+                <table class="data-table" id="sites-table"></table>
+            </section>
+
+            <!-- Settings Section -->
+            <section id="settings" class="admin-section">
+                <h2>System Settings</h2>
+                <button class="btn" id="backup-db-btn">Backup Database</button>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modals for creating items -->
+    <div id="create-test-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h3>Create New Test</h3>
+        <form id="create-test-form"></form>
+      </div>
+    </div>
+
+    <button class="theme-toggle" id="theme-toggle-btn">🌙</button>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
